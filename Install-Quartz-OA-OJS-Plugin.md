@@ -1,5 +1,3 @@
-# Install Quartz OA OJS plugin
-
 ## Download
 
 To install the plugin, first, download `QuartzOAPlugin.tar.gz` file from the last version of the plugin from our [releases page](https://github.com/DecentralizedScience/QuartzOA-OJS-Plugin/releases)
